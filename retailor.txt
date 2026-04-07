@@ -1,0 +1,36 @@
+Rewrite the existing landing page in the current directory so it is specifically tailored to the actual MDGenius AI product at mdgeniusai.com.
+
+Use this product positioning:
+- Product name: MDGenius AI Navigator
+- Core concept: an intelligent platform that dynamically adapts to user role
+- User roles: Patient, Clinic, Investor, Partner
+- Key promise: personalized insights, seamless interaction, and AI-driven guidance from first click to full recovery
+- Mention modules: PICS™, NOVA™, PREP AI™, AURA™
+- Position it as a category-defining intelligent navigation layer for the healthcare ecosystem, not a generic clinic automation tool
+
+Rewrite the copy and structure to reflect the actual product.
+Keep it premium, high-conviction, and commercial, but grounded in the real product story.
+
+Keep or improve these sections:
+- Hero
+- Role-based experience section
+- Product modules section
+- How the navigator works
+- Why it matters / ecosystem value
+- Testimonials placeholders tailored to stakeholders
+- FAQ
+- Final CTA
+
+Design direction:
+- Keep premium SaaS quality
+- Make it feel like a sophisticated AI interface for healthcare transformation
+- Stronger product specificity, less template language
+- Dark premium aesthetic is fine
+
+Technical constraints:
+- Only edit index.html, styles.css, script.js, README.md as needed
+- No frameworks or dependencies
+- Production-clean
+
+Also remove stale generic practice-management language that no longer fits.
+Return only a short summary.
